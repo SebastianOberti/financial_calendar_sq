@@ -3,8 +3,8 @@
 ## Project overview
 Financial task calendar for seQura Finance team. Tracks one-time, monthly, and quarterly tasks across four teams (Accounting, Treasury, Strategic, Corporate). Sends automatic Slack alerts to #financial-calendar when tasks are overdue.
 
-**Live app**: (set after first Netlify deploy)
-**Repo**: (set after first GitHub push)
+**Live app**: https://financial-calendar-sq.netlify.app
+**Repo**: https://github.com/SebastianOberti/financial_calendar_sq
 
 ---
 
